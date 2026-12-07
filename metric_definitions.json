@@ -1,0 +1,1 @@
+{"synthetic":true,"definitions":[{"id":"demo_on_time","label":"Zamanında tamamlanma","unit":"percent","direction":"higher","aggregation":"none","description":"Kurgusal aylık gösterge; gerçek performans verisi değildir."},{"id":"demo_cycle","label":"Ortalama işlem süresi","unit":"days","direction":"lower","aggregation":"none","description":"Kurgusal aylık süre göstergesi."}]}

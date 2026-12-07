@@ -1,0 +1,41 @@
+{
+  "fixture_version": "0.1",
+  "synthetic": true,
+  "organization": "Kurgusal Kurum Alpha",
+  "as_of": "2026-12-07T09:00:00Z",
+  "departments": [
+    {"id":"D01","name":"Demo Koordinasyon"}, {"id":"D02","name":"Demo Teknoloji"}, {"id":"D03","name":"Demo Süreç"}
+  ],
+  "people": [
+    {"id":"P01","display_name":"Demo Kişi A","department_id":"D01"}, {"id":"P02","display_name":"Demo Kişi B","department_id":"D02"}, {"id":"P03","display_name":"Demo Kişi C","department_id":"D03"}
+  ],
+  "work_items": [
+    {"id":"W01","title":"Demo veri standardizasyonu","description":"Kurgusal ortak alan sözlüğü çalışması","type":"project","status":"blocked","priority":"high","owner_id":"P02","due_date":"2026-12-04","started_on":"2026-11-15","progress_pct":35,"last_business_update_at":"2026-11-28T09:00:00Z","stakeholder_state":"reviewed","dependency_state":"reviewed","source_label":"Sentetik fixture","archived_at":null,"completed_at":null},
+    {"id":"W02","title":"Demo yönetim raporu","type":"routine","status":"in_progress","priority":"normal","owner_id":"P01","due_date":"2026-12-10","progress_pct":null,"last_business_update_at":"2026-12-07T08:00:00Z","stakeholder_state":"partial","dependency_state":"reviewed","source_label":"Sentetik fixture","archived_at":null,"completed_at":null},
+    {"id":"W03","title":"Demo dijitalleşme değerlendirmesi","type":"request","status":"waiting","priority":"high","owner_id":"P01","due_date":"2026-12-14","progress_pct":null,"last_business_update_at":"2026-12-05T08:00:00Z","stakeholder_state":"partial","dependency_state":"reviewed","source_label":"Sentetik fixture","archived_at":null,"completed_at":null},
+    {"id":"W04","title":"Demo süreç incelemesi","type":"other","status":"new","priority":"normal","owner_id":null,"due_date":null,"progress_pct":null,"last_business_update_at":null,"stakeholder_state":"unknown","dependency_state":"unknown","source_label":"Sentetik fixture","archived_at":null,"completed_at":null},
+    {"id":"W05","title":"Demo aylık kontrol","type":"routine","status":"completed","priority":"normal","owner_id":"P03","due_date":"2026-12-01","progress_pct":null,"last_business_update_at":"2026-12-01T08:00:00Z","stakeholder_state":"unknown","dependency_state":"unknown","source_label":"Sentetik fixture","archived_at":null,"completed_at":"2026-12-01T08:00:00Z"},
+    {"id":"W06","title":"Demo arşiv örneği","type":"project","status":"completed","priority":"low","owner_id":"P03","due_date":"2026-11-20","progress_pct":100,"last_business_update_at":"2026-11-20T08:00:00Z","stakeholder_state":"reviewed","dependency_state":"reviewed","source_label":"Sentetik fixture","archived_at":"2026-11-25T09:00:00Z","completed_at":"2026-11-20T08:00:00Z"}
+  ],
+  "stakeholders": [
+    {"id":"S01","work_id":"W01","person_id":"P02","department_id":null,"role":"responsible"},
+    {"id":"S02","work_id":"W01","person_id":null,"department_id":"D01","role":"impacted"},
+    {"id":"S03","work_id":"W01","person_id":"P01","department_id":null,"role":"contributor"},
+    {"id":"S04","work_id":"W02","person_id":"P01","department_id":null,"role":"responsible"},
+    {"id":"S05","work_id":"W03","person_id":"P03","department_id":null,"role":"decision_maker"}
+  ],
+  "actions": [
+    {"id":"A01","work_id":"W01","title":"Demo revize çalışma planı","owner_id":"P02","due_date":"2026-12-03","status":"open","completed_at":null},
+    {"id":"A02","work_id":"W02","title":"Demo veri kontrolü","owner_id":"P01","due_date":"2026-12-09","status":"in_progress","completed_at":null},
+    {"id":"A03","work_id":"W03","title":"Demo değerlendirme hazırlığı","owner_id":"P01","due_date":"2026-12-12","status":"open","completed_at":null},
+    {"id":"A04","work_id":"W05","title":"Demo kontrol listesini bitir","owner_id":"P03","due_date":"2026-12-01","status":"completed","completed_at":"2026-12-01T08:00:00Z"}
+  ],
+  "work_updates": [
+    {"id":"U01","work_id":"W01","body":"Kurgusal veri alanları belirlendi; revizyon bekleniyor.","occurred_at":"2026-11-28T09:00:00Z","actor_label":"Demo Kullanıcı"},
+    {"id":"U02","work_id":"W02","body":"Kurgusal rapor taslağı hazırlandı.","occurred_at":"2026-12-07T08:00:00Z","actor_label":"Demo Kullanıcı"}
+  ],
+  "meetings": [{"id":"M01","work_id":"W03","title":"Demo değerlendirme toplantısı","occurred_at":"2026-12-05T08:00:00Z","notes":"Kurgusal alternatifler değerlendirildi."}],
+  "decisions": [{"id":"C01","work_id":"W03","meeting_id":"M01","title":"Demo pilot kapsamı kararı","status":"pending","rationale":null,"decided_at":null,"owner_id":"P03"}],
+  "dependencies": [{"id":"L01","predecessor_id":"W01","successor_id":"W02","note":"Kurgusal öncül ilişki"},{"id":"L02","predecessor_id":"W02","successor_id":"W03","note":"Kurgusal öncül ilişki"}],
+  "history_events": [{"id":"H01","work_id":"W01","event_type":"update_added","event_at":"2026-11-28T09:00:00Z","actor_label":"Demo Kullanıcı","summary":"Kurgusal gelişme kaydedildi.","entity_id":"U01"}]
+}
